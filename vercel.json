@@ -1,15 +1,17 @@
- {
+  {
+      "framework": null,
+      "installCommand": "",
+      "buildCommand": "mkdir -p redirect-out && echo Redirecting > redirect-out/index.html",
+      "outputDirectory": "redirect-out",
       "redirects": [
         {
           "source": "/about(.*)",
-          "destination":
-          "https://karawangdev.com/manifesto",
+          "destination": "https://karawangdev.com/manifesto",
           "statusCode": 301
         },
         {
           "source": "/events(.*)",
-          "destination":
-          "https://karawangdev.com/events",
+          "destination": "https://karawangdev.com/events",
           "statusCode": 301
         },
         {
