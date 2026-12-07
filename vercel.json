@@ -1,11 +1,21 @@
-{
-    "buildCommand": "npm run build",
-    "outputDirectory": ".next",
-    "framework": "nextjs",
-    "rewrites": [
+ {
+      "redirects": [
         {
-            "source": "/(.*)",
-            "destination": "/index.html"
+          "source": "/about(.*)",
+          "destination":
+          "https://karawangdev.com/manifesto",
+          "statusCode": 301
+        },
+        {
+          "source": "/events(.*)",
+          "destination":
+          "https://karawangdev.com/events",
+          "statusCode": 301
+        },
+        {
+          "source": "/(.*)",
+          "destination": "https://karawangdev.com/",
+          "statusCode": 301
         }
-    ]
-}
+      ]
+    }
